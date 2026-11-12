@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.38",
-    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.38/lvgl_demo_v9.bin",
-    "sha256":  "19e256d3b6c2a382280511b8ccbc4dadf77a6dc5d8515006400b356cb5a199f5",
+    "version":  "1.1.43",
+    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.43/lvgl_demo_v9.bin",
+    "sha256":  "7922faf8053f4e4133673f023c92e3534a0f34414f5faf8c7a5460425c757884",
     "is_critical":  false,
-    "release_notes":  "opti batterie2",
-    "size_bytes":  4254944
+    "release_notes":  "change id 2",
+    "size_bytes":  4293920
 }
