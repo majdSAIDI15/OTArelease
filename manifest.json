@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.43",
-    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.43/lvgl_demo_v9.bin",
-    "sha256":  "7922faf8053f4e4133673f023c92e3534a0f34414f5faf8c7a5460425c757884",
+    "version":  "1.1.45",
+    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.45/lvgl_demo_v9.bin",
+    "sha256":  "d2b11684ee072d5e59bd5316a7bf8e5889d2c52e82e70f3fce06d79e20419072",
     "is_critical":  false,
-    "release_notes":  "change id 2",
-    "size_bytes":  4293920
+    "release_notes":  "trap tjr utilise param",
+    "size_bytes":  4294560
 }
