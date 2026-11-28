@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.45",
-    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.45/lvgl_demo_v9.bin",
-    "sha256":  "d2b11684ee072d5e59bd5316a7bf8e5889d2c52e82e70f3fce06d79e20419072",
+    "version":  "1.1.46",
+    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.46/lvgl_demo_v9.bin",
+    "sha256":  "e22d3e7f78630b19ae19ce376d593d5c2de59e19befa0da4fdfd253ed5bffc00",
     "is_critical":  false,
-    "release_notes":  "trap tjr utilise param",
-    "size_bytes":  4294560
+    "release_notes":  "RTC USED ",
+    "size_bytes":  4298080
 }
