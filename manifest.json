@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.46",
-    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.46/lvgl_demo_v9.bin",
-    "sha256":  "e22d3e7f78630b19ae19ce376d593d5c2de59e19befa0da4fdfd253ed5bffc00",
+    "version":  "1.1.50",
+    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.50/lvgl_demo_v9.bin",
+    "sha256":  "b1623173db24089c5f7919c4b65d328d959b861bdecfe616c5763bce9b9a6e55",
     "is_critical":  false,
-    "release_notes":  "RTC USED ",
-    "size_bytes":  4298080
+    "release_notes":  "code delivrance ",
+    "size_bytes":  4306576
 }
