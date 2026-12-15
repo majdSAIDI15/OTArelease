@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.50",
-    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.50/lvgl_demo_v9.bin",
-    "sha256":  "b1623173db24089c5f7919c4b65d328d959b861bdecfe616c5763bce9b9a6e55",
+    "version":  "1.1.52",
+    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.52/lvgl_demo_v9.bin",
+    "sha256":  "8e13da36d0488c785fb9899bb865afa706f638b2a670abbff36f7bce9ae1d320",
     "is_critical":  false,
-    "release_notes":  "code delivrance ",
-    "size_bytes":  4306576
+    "release_notes":  "QR CODE",
+    "size_bytes":  4343808
 }
