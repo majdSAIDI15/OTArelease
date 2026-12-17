@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.52",
-    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.52/lvgl_demo_v9.bin",
-    "sha256":  "8e13da36d0488c785fb9899bb865afa706f638b2a670abbff36f7bce9ae1d320",
+    "version":  "1.1.53",
+    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.53/lvgl_demo_v9.bin",
+    "sha256":  "bfccc548e0539e49ed3f317bae78ac4647f518e05d50ca91a3a4468129bdf213",
     "is_critical":  false,
-    "release_notes":  "QR CODE",
-    "size_bytes":  4343808
+    "release_notes":  "passage infirmier v1",
+    "size_bytes":  4373376
 }
