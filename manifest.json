@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.54",
-    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.54/lvgl_demo_v9.bin",
-    "sha256":  "d474165fb5e0d55ec263fa2a8e16aa91839878eb8e7217068ee19370920bac39",
+    "version":  "1.1.55",
+    "url":  "https://github.com/majdSAIDI15/OTArelease/releases/download/v1.1.55/lvgl_demo_v9.bin",
+    "sha256":  "5e0bcef4467102d47cfc2295edb4c40d76af8257cf206cc7b870ad716e8de35a",
     "is_critical":  false,
-    "release_notes":  "passage infirmier v1 corriger ",
-    "size_bytes":  4373888
+    "release_notes":  "beug session remplissage corriger",
+    "size_bytes":  4376336
 }
